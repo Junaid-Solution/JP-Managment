@@ -1,0 +1,62 @@
+{
+
+
+    "nav": {
+      "home": "Inicio",
+      "about": "Sobre nosotros",
+      "services": "Servicios",
+      "caseStudies": "Casos de éxito",
+      "applynow": "Aplica ahora",
+      "JP1": "JP - arranque",
+      "JP2": "Japón - Premium",
+      "JP3": "Japón - Élite",
+      "JP4": "JP - Cambiar",
+      "language": "Idioma"
+    },
+      "contact": {
+   "heroTitle": "Aplica ahora para trabajar con JP",
+   "heroSubTitle": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint beatae est enim nam, commodi iure?",
+   "faqsTitle": "Preguntas frecuentes: ¿Listo para JP?",
+   "faqsSubTitle": "Lo que necesitas saber sobre una carrera en JP",
+   "faq1":"¿Cuánto tiempo necesito invertir?", 
+      "faq2":"¿Cuánto tiempo pasará hasta que vea resultados?", 
+      "faq3":"¿Cuál es la duración del contrato?",
+      "faq4":"¿En qué plataformas de redes sociales estaré activo?",
+      "faq5":"¿Permaneceré anónimo en mi país de origen?",
+      "faq6":"¿Quién es el propietario de los derechos de mi contenido?"
+
+
+      },
+  
+  
+  
+  
+  "cta1":"Conviértete en parte de la familia JP",
+        "cta2":"15 minutos que cambiarán tu vida",
+        "cta3":"Aplica ahora",
+      
+       
+        "footer": {
+          "general":"General",
+          "home":"Inicio",
+          "about":"Sobre nosotros",
+          "services":"Servicios",
+          "caseStudies":"Casos de éxito",
+          "JP1":"JP - Starter",
+          "JP2":"JP - Premium",
+          "JP3":"JP - Elite",
+          "JP4":"JP – Switch",
+          "contact":"Contacto",
+          "other":"otro",
+          "imprint":"Imprimir",
+          "sitemap":"Mapa del sitio",
+          "copyright":"@2025 Junaid_Solution. Todos los derechos reservados."
+        }
+  
+  
+  
+  
+  
+  
+  
+    }

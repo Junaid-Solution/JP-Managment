@@ -1,0 +1,71 @@
+{
+
+
+    "nav": {
+      "home": "Inicio",
+      "about": "Sobre nosotros",
+      "services": "Servicios",
+      "caseStudies": "Casos de éxito",
+      "applynow": "Aplica ahora",
+      "JP1": "JP - arranque",
+      "JP2": "Japón - Premium",
+      "JP3": "Japón - Élite",
+      "JP4": "JP - Cambiar",
+      "language": "Idioma"
+    },
+      "elite": {
+      "businessHasNoLimits":"Nuestro negocio tiene límites",
+       "asia24":"De los miedos financieros a la libertad financiera",
+       "problem":"Problema",
+       "problemtext":"El viaje de Asia en OnlyFans comenzó con gran éxito en 2019. Pero cuando el agotamiento y un embarazo inesperado pusieron su vida patas arriba, se encontró en una crisis financiera, luchando por llegar a fin de mes.",
+       "solution":"Solución",
+       "solutiontext":"Intervenimos y creamos una estrategia de contenido personalizada, diseñada para el nuevo estilo de vida de Asia. Con un enfoque en contenido de alto impacto y bajo esfuerzo, la ayudamos a optimizar sus ingresos mientras trabajaba solo 2 horas al día, brindándole la libertad financiera que necesitaba sin sacrificar tiempo con su hijo.",
+       "result":"Resultado",
+       "resulttext":"Asia disfruta ahora de una ingresos estables, independencia financiera y más tiempo de calidad con su hijo todo mientras trabaja en sus términos.",
+       "feedback":"Sus comentarios",
+       "showcase":"Escaparate",
+       
+
+       "faqsTitle": "Preguntas frecuentes: ¿Listo para JP?",
+   "faqsSubTitle": "Lo que necesitas saber sobre una carrera en JP",
+   "faq1":"¿Cuánto tiempo necesito invertir?", 
+      "faq2":"¿Cuánto tiempo pasará hasta que vea resultados?", 
+      "faq3":"¿Cuál es la duración del contrato?",
+      "faq4":"¿En qué plataformas de redes sociales estaré activo?",
+      "faq5":"¿Permaneceré anónimo en mi país de origen?",
+      "faq6":"¿Quién es el propietario de los derechos de mi contenido?"
+
+      },
+  
+  
+  
+  
+  "cta1":"Conviértete en parte de la familia JP",
+        "cta2":"15 minutos que cambiarán tu vida",
+        "cta3":"Aplica ahora",
+      
+       
+        "footer": {
+          "general":"General",
+          "home":"Inicio",
+          "about":"Sobre nosotros",
+          "services":"Servicios",
+          "caseStudies":"Casos de éxito",
+          "JP1":"JP - Starter",
+          "JP2":"JP - Premium",
+          "JP3":"JP - Elite",
+          "JP4":"JP – Switch",
+          "contact":"Contacto",
+          "other":"otro",
+          "imprint":"Imprimir",
+          "sitemap":"Mapa del sitio",
+          "copyright":"@2025 Junaid_Solution. Todos los derechos reservados."
+        }
+  
+  
+  
+  
+  
+  
+  
+    }

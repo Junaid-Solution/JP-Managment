@@ -1,0 +1,79 @@
+{
+
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "services": "Dienstleistungen",
+    "caseStudies": "Fallstudien",
+    "applynow": "Jetzt bewerben",
+    "JP1": "JP - Starter",
+    "JP2": "JP - Premium",
+    "JP3": "JP - Elite",
+    "JP4": "JP – Schalter",
+    "language": "Sprachen"
+  },
+    "about": {
+      "title": "Vergiss alles, was du über Agenturen weißt.",
+      "subtitle": "Scheiß auf Normalität. Sei JP.",
+      "team": "Teammitglieder",
+      "experience": "Jahre Erfahrung",
+      "monthly": "Monatlicher Umsatz",
+
+
+      "asia24":"Von finanziellen Ängsten zur finanziellen Freiheit",
+      "problem":"Problem",
+      "problemtext":"Asias OnlyFans-Reise begann 2019 mit großem Erfolg. Doch als Burnout und eine unerwartete Schwangerschaft ihr Leben auf den Kopf stellten, geriet sie in eine finanzielle Krise und kämpfte darum, über die Runden zu kommen.",
+      "solution":"Lösung",
+      "solutiontext":"Wir trat ein und erstellten eine personalisierte Content-Strategie, die für Asias neue Lebensweise entwickelt wurde. Mit einem Fokus auf hochwirkendes, wenig Aufwand verbringen Inhalt, halfen wir ihr dabei, ihre Einnahmen zu optimieren, während sie nur 2 Stunden pro Tag arbeitete-gab ihr die finanzielle Freiheit, die sie brauchte, ohne Zeit mit ihrem Sohn zu verlieren.",
+      "result":"Ergebnis",
+      "resulttext":"Asia genießt nun eine stabile Einnahme, finanzielle Unabhängigkeit und mehr Qualität-Zeit mit ihrem Sohn-all während sie auf ihren Bedingungen arbeitet.",
+      "feedback":"Ihr Feedback",
+      "showcase":"Schaufenster",
+
+      "about": "JP Management US, eine Zweigstelle der renommierten OnlyFans-Agentur ‚JP Management‘  <br> <br> ist seit 2020 ein führender Name in der Branche. Bekannt für unser umfassendes Netzwerk an qualifizierten Mitarbeitern, bieten wir aufstrebenden Models die Werkzeuge <br><br> und Fachwissen, um zu den besten 1 % der OnlyFans-Ersteller zu gehören. Unser Team aus OnlyFans-Marketingexperten setzt sich für Ihren Erfolg ein. <br> <br> Mit unseren bewährten Strategien und unserem Engagement für Spitzenleistungen haben wir uns <br> <br> als eine der am häufigsten im Internet genannten Agenturen etabliert. <br> <br> Unsere Agentur für OnlyFans hat ein Ziel: Ihre Ambitionen in die Realität umzusetzen.",
+      "values":"Unsere Werte.",
+      "values1":"Worauf Sie bei uns zählen können",
+      "transparency":"Transparenz",
+      "transparencytext":"Klare Kommunikation von Anfang an. Sie sind immer über alle Schritte, Strategien und Ergebnisse Ihres Unternehmens informiert.",
+      "trust":"Vertrauen",
+      "trusttext":"Eine erfolgreiche Zusammenarbeit basiert auf gegenseitigem Vertrauen. Sie verlassen sich auf unsere Strategien, wir auf Ihre Umsetzung.",
+      "individuality":"Individualität",
+      "individualitytext":"Jeder Kreative ist einzigartig. Wir passen unsere Strategien an Ihre Persönlichkeit und Ihren Stil an. Wir glauben nicht an starre Systeme.",
+      "sustainability":"Nachhaltigkeit",
+      "sustainabilitytext":"Wir konzentrieren uns auf langfristigen Erfolg. Unsere Strategien sind darauf ausgelegt, Ihr Unternehmen Schritt für Schritt aufzubauen und kontinuierlich weiterzuentwickeln.",
+      "partnership":"Partnerschaft",
+      "partnershiptext":"Wir verstehen uns als Ihr strategischer Partner auf Augenhöhe. Ihr Erfolg ist unser gemeinsames Ziel und dafür geben wir täglich unser Bestes.",
+      "expertise":"Sachverstand",
+      "expertisetext":"Unser Team verfügt über langjährige Erfahrung im Creator Management. Wir kombinieren datenbasierte Strategien mit kreativen Lösungen.",
+      "departments":"Abteilungen",
+      "everyArea":"Jeder Bereich in Expertenhänden",
+      "marketing":"Marketingabteilung.",
+      "marketingtext":"Wir entwickeln Ihre Marketingstrategie, analysieren Trends und optimieren Ihre Performance. Mit psychologisch fundiertem Marketing steigern wir Ihre Reichweite und Conversion.",
+      "content":"Content-Experten",
+      "contenttext":"Von der Content-Planung bis zur kreativen Umsetzung: Wir wissen, was Ihre Follower begeistert und wie wir Sie aus der Masse hervorstechen lassen.",
+      "chat":"Chat-Spezialisten",
+      "chattext":"Professionelles Chat-Management rund um die Uhr. Schnelle Antworten, Fan-Bindung und maximale Konversion durch bewährte Kommunikationsstrategien.",
+      "technical":"Technische Unterstützung",
+      "technicaltext":"Wir kümmern uns um die technische Seite Ihrer Inhalte, lösen Probleme und sorgen für einen reibungslosen Betrieb auf allen Plattformen.",
+      "strategy":"Strategieberater",
+      "strategytext":"Ihr persönliches Strategieteam analysiert Potenziale und entwickelt Ihren individuellen Erfolgsplan für nachhaltiges Wachstum.",
+      "risk":"Abteilung Risikomanagement",
+      "risktext":"Wir schützen Ihre Inhalte und Ihre Privatsphäre. Unser Team kümmert sich um die Beseitigung unerwünschter Lecks und sorgt für proaktiven Schutz Ihrer Online-Präsenz."
+    },
+
+
+
+    "cta1":"Werden Sie Teil der JP-Familie",
+    "cta2":"15 Minuten, die Ihr Leben verändern werden",
+    "cta3":"Jetzt bewerben",
+  
+    "footer": {
+      "general":"Allgemein",
+      "contact":"Kontakt",
+      "other":"Andere",
+      "imprint":"Impressum",
+      "sitemap":"Sitemap",
+      "copyright":"@2025 Junaid_Solution. Alle Rechte vorbehalten"
+    }
+    
+  }

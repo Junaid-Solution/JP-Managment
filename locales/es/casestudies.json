@@ -1,0 +1,69 @@
+{
+
+
+    "nav": {
+      "home": "Inicio",
+      "about": "Sobre nosotros",
+      "services": "Servicios",
+      "caseStudies": "Casos de éxito",
+      "applynow": "Aplica ahora",
+      "JP1": "JP - arranque",
+      "JP2": "Japón - Premium",
+      "JP3": "Japón - Élite",
+      "JP4": "JP - Cambiar",
+      "language": "Idioma"
+    },
+      "caseStudies": {
+       "heroTitle": "Los sueños se convirtieron en números",
+       "heroSubTitle": "Estos relatos cambiarán tu perspectiva",
+       "asia24":"De los miedos financieros a la libertad financiera",
+       "problem":"Problema",
+       "problemtext":"El viaje de Asia en OnlyFans comenzó con gran éxito en 2019. Pero cuando el agotamiento y un embarazo inesperado pusieron su vida patas arriba, se encontró en una crisis financiera, luchando por llegar a fin de mes.",
+       "solution":"Solución",
+       "solutiontext":"Intervenimos y creamos una estrategia de contenido personalizada, diseñada para el nuevo estilo de vida de Asia. Con un enfoque en contenido de alto impacto y bajo esfuerzo, la ayudamos a optimizar sus ingresos mientras trabajaba solo 2 horas al día, brindándole la libertad financiera que necesitaba sin sacrificar tiempo con su hijo.",
+       "result":"Resultado",
+       "resulttext":"Asia disfruta ahora de una ingresos estables, independencia financiera y más tiempo de calidad con su hijo todo mientras trabaja en sus términos.",
+       "feedback":"Sus comentarios",
+       "showcase":"Escaparate",
+       "emilia":"Emilia, 22",
+       "fromCareerSetback":"De un revés profesional a un estilo de vida de ensueño",
+       "problemtext1":"Una lesión de rodilla y un dolor crónico obligaron a Emilia a suspender su carrera como voleibolista. Atrapada en un exigente trabajo a tiempo completo en Portugal, no tenía tiempo para el deporte, la familia ni su crecimiento personal. Se sentía estancada.",
+       "solutiontext1":"Diseñamos una estrategia personalizada para OnlyFans que aprovechó su trayectoria deportiva y su personalidad auténtica. Al crear un plan de contenido que resaltaba sus fortalezas únicas, Emilia logró construir un negocio de OF próspero sin sacrificar sus pasiones..",
+       "resulttext1":"Hoy, Emilia ha recuperado su libertad financiera. Puede volver a jugar al voleibol, mantener a su familia en Brasil e incluso ahorrar para su propia casa, todo gracias a unos ingresos sostenibles de OnlyFans.",
+       "realTestimonials":"Testimonios reales de nuestros creadores",
+       "realResults":"Resultados reales de nuestra colaboración"
+
+      },
+  
+  
+  
+  
+  "cta1":"Conviértete en parte de la familia JP",
+        "cta2":"15 minutos que cambiarán tu vida",
+        "cta3":"Aplica ahora",
+      
+       
+        "footer": {
+          "general":"General",
+          "home":"Inicio",
+          "about":"Sobre nosotros",
+          "services":"Servicios",
+          "caseStudies":"Casos de éxito",
+          "JP1":"JP - Starter",
+          "JP2":"JP - Premium",
+          "JP3":"JP - Elite",
+          "JP4":"JP – Switch",
+          "contact":"Contacto",
+          "other":"otro",
+          "imprint":"Imprimir",
+          "sitemap":"Mapa del sitio",
+          "copyright":"@2025 Junaid_Solution. Todos los derechos reservados."
+        }
+  
+  
+  
+  
+  
+  
+  
+    }

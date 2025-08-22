@@ -1,0 +1,85 @@
+
+{
+
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "services": "Services",
+      "caseStudies": "Case Studies",
+      "applynow": "Apply Now",
+      "JP1": "JP - Starter",
+      "JP2": "JP - Premium",
+      "JP3": "JP - Elite",
+      "JP4": "JP - Switch",
+      "language": "Language"
+    },
+
+      "elite": {
+
+        "businessHasNoLimits":"Our Business Has No Limits",
+        
+
+
+
+      "asia24":"From Financial Fears to Financial Freedom",
+      "problem":"Problem",
+      "problemtext":"Asia&#x27;s OnlyFans journey started with great success in 2019. But when burnout and an unexpected pregnancy turned her life upside down, she found herself in a financial crisis, struggling to make ends meet.",
+      "solution":"Solution",
+      "solutiontext":"We stepped in and created a personalized content strategy designed for Asia&#x27;s new lifestyle. With a focus on high-impact, low-effort content, we helped her optimize her earnings while working just 2 hours a day-giving her the financial freedom she needed without sacrificing time with her child.",
+      "result":"Result",
+      "resulttext":"Asia now enjoys a stable income, financial independence, and more quality time with her son-all while working on her terms.",
+      "feedback":" Her Feedback",
+      "showcase":"Showcase",
+
+      "faqsTitle": "FAQ - Ready for JP?",
+      "faqsSubTitle": "What you need to know about a career with JP",
+      "faq1":"How much time do I need to invest?",  
+      "faq2":"How long before I see results?",
+      "faq3":" What&#x27;s the contract duration?",
+      "faq4":"Which social media platforms will I be active on? ",
+      "faq5":"Will I remain anonymous in my home country?",
+      "faq6":"Who owns the rights to my content?"
+      
+      },
+  
+  
+  
+      
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      "cta1":"Become part of the JP Family",
+      "cta2":"15 minutes that will change your life",
+      "cta3":"Apply Now",
+    
+  
+    "footer": {
+      "general":"General",
+      "home":"Home",
+      "about":"About Us",
+      "services":"Services",
+      "caseStudies":"Case Studies",
+      "applynow":"Apply Now",
+      "JP1":"JP - Starter",
+      "JP2":"JP - Premium",
+      "JP3":"JP - Elite",
+      "JP4":"JP - Switch",
+      "contact":"ContaCt",
+      "other":"Other",
+      "imprint":"Imprint",
+      "sitemap":"Sitemap",
+      "copyright":"@2025 Junaid_Solution. All rights reserved."
+    }
+    }
